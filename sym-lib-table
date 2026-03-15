@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Фонокорректор")(type "KiCad")(uri "${KIPRJMOD}/Фонокорректор.kicad_sym")(options "")(descr ""))
+)
